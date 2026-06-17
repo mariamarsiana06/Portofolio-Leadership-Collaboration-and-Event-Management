@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 4 | Leadership & Event Management</title>
+    <!-- Pastikan nama file CSS-mu persis 'style.css' dan berada di folder yang sama dengan HTML ini -->
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Background Gradasi Bergerak -->
+    <div class="bg-animated"></div>
+
+    <main class="container">
+        
+        <!-- HERO SECTION -->
+        <header class="glass-panel reveal text-center">
+            <h2>Leadership, Collaboration, and Event Management</h2>
+            <div class="hero-image-container">
+                <img src="image/gambar8.png" alt="Cultural Performance: Wajah Nusantara" class="hero-img">
+            </div>
+        </header>
+
+        <!-- OVERVIEW -->
+        <section class="glass-panel reveal">
+            <h3>Overview</h3>
+            <p>Sepanjang masa perkuliahan, saya aktif berkontribusi dalam berbagai kegiatan organisasi, kepanitiaan, dan acara kampus yang melibatkan koordinasi tim, pengelolaan kegiatan, komunikasi antaranggota, serta pelaksanaan acara berskala besar. Melalui pengalaman ini, saya belajar bagaimana bekerja secara kolaboratif, mengelola tanggung jawab yang beragam, dan memastikan setiap kegiatan dapat berjalan dengan lancar sesuai tujuan yang telah ditetapkan.</p>
+        </section>
+
+        <!-- CULTURAL PERFORMANCE -->
+        <section class="glass-panel reveal project-flex">
+            <div class="image-wrapper">
+                <img src="image/gambar8.png" alt="Cultural Performance">
+            </div>
+            <div class="text-wrapper">
+                <h3>Cultural Performance: Wajah Nusantara</h3>
+                <p>Berpartisipasi sebagai penari dalam acara Wajah Nusantara dengan membawakan pertunjukan bertema Ciung Wanara, sebuah cerita rakyat yang berasal dari tanah Sunda. Kegiatan ini melibatkan proses latihan, kerja sama tim, pendalaman karakter, serta penampilan di hadapan audiens sebagai bentuk apresiasi terhadap budaya dan seni tradisional Indonesia. Pengalaman ini mengajarkan pentingnya disiplin, kolaborasi, dan kemampuan beradaptasi dalam sebuah pertunjukan yang melibatkan banyak orang.</p>
+            </div>
+        </section>
+
+        <!-- STAGE MANAGER -->
+        <section class="glass-panel reveal project-flex reverse">
+            <div class="image-wrapper">
+                <img src="image/gambar9.png" alt="Stage Manager">
+            </div>
+            <div class="text-wrapper">
+                <h3>Stage Manager</h3>
+                <p>Berperan sebagai Stage Manager dalam penyelenggaraan acara pertunjukan tari dengan tanggung jawab mengoordinasikan aktivitas di belakang panggung. Saya memastikan kesiapan penampil, mengatur alur pergantian penampilan, serta menjaga komunikasi antara panitia dan pengisi acara agar seluruh rangkaian kegiatan dapat berjalan sesuai jadwal dan perencanaan. Pengalaman ini memperkuat kemampuan koordinasi, manajemen waktu, dan penyelesaian masalah dalam situasi yang dinamis.</p>
+            </div>
+        </section>
+
+        <!-- BADMINTON -->
+        <section class="glass-panel reveal project-flex">
+            <div class="image-wrapper">
+                <img src="image/gambar10.png" alt="Badminton Division Coordinator">
+            </div>
+            <div class="text-wrapper">
+                <h3>Badminton Division Coordinator</h3>
+                <p>Menjadi Koordinator Divisi Badminton dalam sebuah kegiatan kampus dengan tanggung jawab mengelola kebutuhan operasional kompetisi. Tugas yang dilakukan meliputi penyusunan jadwal pertandingan, koordinasi peserta dan panitia, serta pengawasan jalannya kompetisi untuk memastikan seluruh kegiatan berlangsung secara tertib dan efisien. Pengalaman ini memberikan pemahaman mengenai pentingnya perencanaan, komunikasi, dan kepemimpinan dalam mengelola sebuah acara.</p>
+            </div>
+        </section>
+
+        <!-- PDD & GALLERY -->
+        <section class="glass-panel reveal text-center">
+            <div class="text-wrapper mb-40">
+                <h3>Publication, Documentation, and Design (PDD)</h3>
+                <p>Sebagai anggota Divisi Publikasi, Dokumentasi, dan Desain (PDD), saya terlibat dalam pembuatan materi visual, dokumentasi kegiatan, dan penyebaran informasi acara kepada peserta. Saya berkontribusi dalam menghasilkan desain publikasi yang informatif dan menarik, sekaligus mendukung kebutuhan dokumentasi selama kegiatan berlangsung. Pengalaman ini membantu saya mengembangkan kemampuan desain visual, komunikasi informasi, dan perhatian terhadap detail dalam menyampaikan pesan kepada audiens.</p>
+            </div>
+            
+            <div class="tri-gallery">
+                <div class="image-wrapper"><img src="image/gambar11.jpg" alt="PDD Poster 1"></div>
+                <div class="image-wrapper"><img src="image/gambar12.jpg" alt="PDD Poster 2"></div>
+                <div class="image-wrapper"><img src="image/gambar13.jpg" alt="PDD Poster 3"></div>
+            </div>
+        </section>
+
+        <!-- WHAT I LEARNED -->
+        <section class="glass-panel reveal">
+            <h3>What I Learned</h3>
+            <ul class="learning-list">
+                <li>Leadership and team coordination</li>
+                <li>Event planning and execution</li>
+                <li>Effective communication</li>
+                <li>Time management</li>
+                <li>Problem solving under pressure</li>
+                <li>Visual communication and design</li>
+                <li>Collaboration in multidisciplinary teams</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Script Animasi (Langsung ditanam di HTML agar pasti berjalan) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const reveals = document.querySelectorAll('.reveal');
+            const revealOnScroll = () => {
+                const windowHeight = window.innerHeight;
+                const elementVisible = 100;
+                reveals.forEach((reveal) => {
+                    const elementTop = reveal.getBoundingClientRect().top;
+                    if (elementTop < windowHeight - elementVisible) {
+                        reveal.classList.add('active');
+                    }
+                });
+            };
+            revealOnScroll(); // Jalankan saat pertama kali muat
+            window.addEventListener('scroll', revealOnScroll);
+        });
+    </script>
+</body>
+</html>
